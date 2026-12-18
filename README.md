@@ -1,4 +1,4 @@
-# Départs clients — Cartes de crédit bancaires
+# Départs clients (churn) : cartes de crédit bancaires
 
 **Python · SQL (DuckDB) · Power BI**
 
@@ -125,5 +125,5 @@ Puis exécuter les notebooks dans l'ordre (01, 02, 03).
 
 ## Auteure
 
-**Fatima-Zahra F.** — Data Analyst, après 15 ans en développement commercial et gestion de comptes (IT, banque, assurance, santé).
+**Fatima-Zahra F.**, Data Analyst, après 15 ans de relation client B2B et de gestion de comptes (ESN, banque, assurance, santé).
 [Mon profil GitHub](https://github.com/Fatima-Zahra37)
